@@ -1,5 +1,11 @@
 # VisualSynth
 
+<!-- CDL brand -->
+<a href="https://djshellshoxxx.github.io/circuitdriftlabs/"><img src="styles/cdl-mark.svg" alt="Circuit Drift Labs" width="48" height="48"></a>
+
+[Circuit Drift Labs](https://djshellshoxxx.github.io/circuitdriftlabs/) · [All projects](https://djshellshoxxx.github.io/circuitdriftlabs/#projects) · [Branding guide](CDL_BRANDING.md)
+<!-- /CDL brand -->
+
 VisualSynth is a browser-based visual modular synthesizer from Circuit Drift Labs. The project is currently in the **research, architecture, and specification phase**. No production synthesizer implementation is included yet.
 
 The product goal is to combine four things without weakening the first two: a serious playable synthesizer, a flexible modular synthesis environment, a visual explanation of the active signal path, and an interactive learning/sound-design environment.
